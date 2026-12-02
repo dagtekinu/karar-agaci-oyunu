@@ -1,1 +1,1 @@
-# karar-agaci-oyunu
+# karar_gecikmesi
